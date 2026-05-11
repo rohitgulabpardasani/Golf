@@ -1,0 +1,42 @@
+{
+  "settings": {
+    "auto_fill": true,
+    "default_tee_window": "07:00-09:30",
+    "default_players": 2,
+    "expire_hours_before": 30
+  },
+  "bookings": [
+    {
+      "id": "2026-05-30-saturday-auto",
+      "date": "2026-05-30",
+      "day": "Saturday",
+      "tee_window": "07:00-09:30",
+      "players": 2,
+      "booked": false,
+      "expired": false,
+      "last_attempt": null,
+      "attempts": 0,
+      "booked_at": null,
+      "booked_slot": null,
+      "booking_opens_at": "",
+      "dry_run": false,
+      "notes": ""
+    },
+    {
+      "id": "2026-05-31-sunday-auto",
+      "date": "2026-05-31",
+      "day": "Sunday",
+      "tee_window": "07:00-09:30",
+      "players": 2,
+      "booked": false,
+      "expired": false,
+      "last_attempt": null,
+      "attempts": 0,
+      "booked_at": null,
+      "booked_slot": null,
+      "booking_opens_at": "",
+      "dry_run": false,
+      "notes": ""
+    }
+  ]
+}
